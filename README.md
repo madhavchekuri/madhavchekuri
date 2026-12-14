@@ -27,10 +27,14 @@ Financial Crime Technology professional focused on designing, developing and imp
 
 ## Knowledge Sharing
 
-Visit my professional website for architecture, technical concepts and Financial Crime engineering scenarios.
+Exploring Financial Crime Technology, detection engineering, application architecture, AI/ML and data engineering through practical implementations and technical documentation.
 
-**Website:** [madhavchekuri.com](https://madhavchekuri.com)
+| Topic | Knowledge Sharing |
+|---|---|
+| Historical Behavior Comparison (HBC) | [Z-Score, Occurrence and Recurrence](https://madhavchekuri.com/knowledge/hbc) |
+| Electronic Funds Transfer (EFTA) | [Transaction Monitoring and Risk-Based Detection](https://madhavchekuri.com/knowledge/efta) |
+| Sanctions Monitoring | [Sanctions Architecture and Detection Engineering](https://madhavchekuri.com/knowledge/sanctions) |
 
 ## Portfolio Principles
 
-All portfolio implementations are independently developed educational examples using synthetic data. They do not contain confidential client information, proprietary implementations or production credentials.
+Independent engineering projects demonstrating practical business use cases, architecture patterns and technical implementations using synthetic datasets.
